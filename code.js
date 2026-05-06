@@ -1,4 +1,13 @@
-const sentence = "JavaScript is fun and easy to learn";
+const sentences = [
+    "JavaScript is fun and easy to learn",
+    "Practice makes a person perfect",
+    "Web development is very interesting",
+    "Typing speed improves with regular practice",
+    "HTML CSS and JavaScript work together"
+];
+
+let sentence =
+    sentences[Math.floor(Math.random() * sentences.length)];
 
 let startTime, endTime;
 
